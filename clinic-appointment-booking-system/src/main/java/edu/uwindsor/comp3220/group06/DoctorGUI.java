@@ -27,7 +27,7 @@ public class DoctorGUI {
 
     // builds the screen; call once and put the result in a Scene
     public VBox createView() {
-        doctorBox.setPromptText("Choose a doctor");
+        doctorBox.setPromptText("Doctor's Name");
         doctorBox.setConverter(new StringConverter<>() {
             @Override public String toString(Doctor d) {
                 return d == null ? "" : d.getDoctorName() + " (" + d.getSpecialty() + ")";

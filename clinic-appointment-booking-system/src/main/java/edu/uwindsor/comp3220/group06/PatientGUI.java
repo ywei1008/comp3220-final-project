@@ -28,7 +28,7 @@ public class PatientGUI {
 
     // builds the screen; call once and put the result in a Scene
     public VBox createView() {
-        healthIdField.setPromptText("Health record ID");
+        healthIdField.setPromptText("Health card ID");
 
         doctorBox.setPromptText("Choose a doctor");
         doctorBox.setConverter(new StringConverter<>() {
@@ -64,7 +64,7 @@ public class PatientGUI {
         cancelBtn.setOnAction(e -> onCancel());
 
         VBox root = new VBox(10,
-                new Label("Health record ID:"), healthIdField,
+                new Label("Health card ID:"), healthIdField,
                 new Label("Doctor and date:"), new HBox(10, doctorBox, datePicker),
                 showSlotsBtn, slotList, bookBtn,
                 viewBtn, appointmentList, cancelBtn,
@@ -108,7 +108,7 @@ public class PatientGUI {
     public void onViewAppointments() {
         String healthCardID = healthIdField.getText().trim();
         if (healthCardID.isEmpty()) {
-            messageLabel.setText("Enter your health record ID first.");
+            messageLabel.setText("Enter your health card ID first.");
             return;
         }
         try {

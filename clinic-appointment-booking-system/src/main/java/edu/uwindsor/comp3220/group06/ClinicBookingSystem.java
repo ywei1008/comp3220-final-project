@@ -18,7 +18,7 @@ public class ClinicBookingSystem extends Application {
     @Override
     public void start(Stage stage) {
 
-        Database.createTablesIfMissing();
+        Database.init();
 
         // storage: swap these for the JDBC versions when they're ready
         PatientRepository patientRepo = new JdbcPatientRepository();

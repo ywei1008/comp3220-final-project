@@ -48,7 +48,7 @@ public class PatientGUI {
         appointmentList.setCellFactory(lv -> new ListCell<>() {
             @Override protected void updateItem(Appointment a, boolean empty) {
                 super.updateItem(a, empty);
-                setText(empty || a == null ? null : a.slot().getDate() + " "
+                setText(empty || a == null ? null : a.getTimeSlot().getDate() + " "
                         + a.getTimeSlot().getStartTime() + " (doctor " + a.getDoctorId() + ")");
             }
         });

@@ -49,7 +49,7 @@ public class ClinicBookingSystem extends Application {
         receptionistBtn.setOnAction(e -> openWindow("Receptionist",
                         new ReceptionistGUI(receptionistService).createView(), 450, 800));
 
-        VBox menu = new VBox(10, title, patientBtn, doctorBtn, adminBtn);
+        VBox menu = new VBox(10, title, patientBtn, doctorBtn, receptionistBtn);
         menu.setAlignment(Pos.CENTER);
         menu.setPadding(new Insets(20));
 
